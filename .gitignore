@@ -1,0 +1,26 @@
+cats/
+venv/
+
+# Local Python files and credentials
+.DS_Store
+.vscode/
+.idea/
+__pycache__/
+*.py[cod]
+.mypy_cache/
+.pytest_cache/
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+*.sqlite
+*.sqlite-*
+*.sqlite.bak
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+*.log
+/cats/
